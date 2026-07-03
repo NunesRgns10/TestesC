@@ -9,5 +9,5 @@ int main() {
     scanf("%s", nome);
     printf("o nome digitado foi %s\n", nome);
 
-    return 0;
+    return 0;.
 }
